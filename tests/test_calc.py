@@ -7,6 +7,10 @@ class Calc(unittest.TestCase):
     def test_add(self):
         self.assertEqual(calc.add(2, 3), 5)
 
+    def test_mul(self):
+        self.assertEqual(calc.mul(4, 5), 20)
+        self.assertEqual(calc.mul(-2, 3), -6)
+
     def test_div(self):
         self.assertEqual(calc.div(7, 2), 3.5)
 
